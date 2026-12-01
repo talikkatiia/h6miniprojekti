@@ -1,5 +1,9 @@
 # Salt firewall project
 
+## Tekijät 
+
+Tiia Talikka & Henri Lamppu
+
 ## Sisältö
 
 - [Johdanto](#johdanto)
