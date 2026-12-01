@@ -10,7 +10,7 @@ Tiia Talikka & Henri Lamppu
 - [Demovideo](#demovideo)
 - [Tarvitset](#tarvitset)
 - [Ohjeistus](#ohjeistus)
-- [Testaus ja Lopputulos](testaus ja lopputulos)
+- [Testaus/lopputulos](#testaus/lopputulos)
 
 ## Demovideo
 
