@@ -5,7 +5,6 @@
 - [Johdanto](#johdanto)
 - [Tarvitset](#tarvitset)
 - [Ohjeistus](#ohjeistus)
-- [Lähteet](lähteet)
 
 ## Johdanto
 
@@ -64,9 +63,6 @@ sudo apt install git
 ```
 
 
-### x. Kloonataan Repository
-
-`git clone ___`
 
 ### x. Lisätään salt liittyvät asiat (Tarvitaanko jokaista kohtaa)
 
@@ -143,13 +139,18 @@ Firewall-minion:
        True
 ```
 
+### x. Kloonataan Repository
+
+`git clone ___`
+
+### x. Testaus ja lopputulos (tähän voi laittaa kuvia tai tekstiä tai molempia)
+
 
 
 
 ## Lähteet
 
 Git. Gittutorial. Verkkosivu. 2026. Saatavilla: https://git-scm.com/docs/gittutorial
-
 
 
 Salt allekirjoitusavain. 2026. Saatavilla: https://packages.broadcom.com/ar9factory/api/security/keypair/SaltProjectKey/public 
