@@ -52,7 +52,20 @@ Kun suoritetaan salt-komento, master käsittelee määritykset ja paikallinen mi
 | Verkko |  |
 | Käyttöoikeudet | SSH avain todennus |
 
-## Ohjeistus
+## Ohjeistus (Linux Debian)
+
+### 1. Asennetaan Git
+
+Jos sinulla ei ole Gittiä järjestelmässäsi asennetaan se ensin.
+
+```
+sudo apt update
+sudo apt install git
+```
+
+### 2. Kloonataan Repository
+
+`git clone ___`
 
 
 
