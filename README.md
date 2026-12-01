@@ -13,7 +13,11 @@ Tiia Talikka & Henri Lamppu
 
 ## Demovideo
 
-Link: 
+Link:
+
+## Rakenne
+
+Tähän Tree kuva
 
 ## Johdanto
 
