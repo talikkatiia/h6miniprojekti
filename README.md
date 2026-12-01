@@ -45,6 +45,13 @@ Kun suoritetaan salt-komento, master käsittelee määritykset ja paikallinen mi
 
 ## Tarvitset
 
+| Tarvitaan | Lisätietoja |
+|---|---|
+| Hallintajärjestelmä | Ansible installed (e.g. Debian) |
+| Kohdepalvelin | Debian |
+| Verkko |  |
+| Käyttöoikeudet | SSH avain todennus |
+
 ## Ohjeistus
 
 
