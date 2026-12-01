@@ -3,6 +3,7 @@
 ## Sisältö
 
 - [Johdanto](#johdanto)
+- [Tarvitset](#tarvitset)
 - [Ohjeistus](#ohjeistus)
 - 
 
@@ -42,4 +43,12 @@ Nftables: varsinainen palomuuriohjelma, jonka asetuksia hallitaan
 
 Kun suoritetaan salt-komento, master käsittelee määritykset ja paikallinen minion toteuttaa ne.
 
+## Tarvitset
+
 ## Ohjeistus
+
+
+
+
+
+
