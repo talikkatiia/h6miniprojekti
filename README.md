@@ -159,7 +159,22 @@ Firewall-minion:
 
 `git clone git@github.com:talikkatiia/h6miniprojekti.git`
 
-### x. Testaus ja lopputulos (tähän voi laittaa kuvia tai tekstiä tai molempia)
+### x. Testaus ja lopputulos
+
+Saltin onnistunut suoritus
+
+<img width="622" height="505" alt="image" src="https://github.com/user-attachments/assets/074092e6-2d09-4b0b-9cd8-d5ff859f9a7d" />
+
+Palomuurin tila
+
+<img width="646" height="70" alt="image" src="https://github.com/user-attachments/assets/94b53211-d7e7-4ec4-96a1-3fa400f87e67" />
+
+Palomuurin säännöt
+
+<img width="535" height="282" alt="image" src="https://github.com/user-attachments/assets/35eb0daa-76d3-42ff-9ae0-0587c1c41021" />
+
+
+
 
 
 
