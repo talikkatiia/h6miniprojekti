@@ -78,7 +78,7 @@ sudo apt install git nftables curl gnupg -y
 
 
 
-### x. Lisätään salt liittyvät asiat (Tarvitaanko jokaista kohtaa)
+### 2. Lisätään salt liittyvät asiat
 
 Lisää saltin pakettivaraston allekirjoitusavain
 
@@ -95,7 +95,7 @@ curl -fsSL h,ps://github.com/saltstack/salt-install-
 guide/releases/latest/download/salt.sources | sudo tee /etc/apt/sources.list.d/salt.sources
 ```
 
-Päivitä pakettivarasto
+Päivitä pakettivarastot
 
 `sudo apt update`
 
