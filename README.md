@@ -8,7 +8,7 @@ Tiia Talikka & Henri Lamppu
 
 - [Johdanto](#johdanto)
 - [Demovideo](#demovideo)
-- [Tarvitset](#tarvitset)
+- [Suoritettu](#suoritettu)
 - [Ohjeistus](#ohjeistus)
 - [Testaus/lopputulos](#testaus/lopputulos)
 
