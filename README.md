@@ -10,6 +10,7 @@ Tiia Talikka & Henri Lamppu
 - [Demovideo](#demovideo)
 - [Tarvitset](#tarvitset)
 - [Ohjeistus](#ohjeistus)
+- [Testaus ja Lopputulos](#testaus ja lopputulos)
 
 ## Demovideo
 
@@ -153,7 +154,7 @@ Firewall-minion:
 
 `git clone git@github.com:talikkatiia/h6miniprojekti.git`
 
-### 4. Testaus ja lopputulos
+## Testaus ja lopputulos
 
 Testaus on demovideossa, mutta tässä vielä komennot
 
