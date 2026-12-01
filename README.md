@@ -149,11 +149,29 @@ Firewall-minion:
        True
 ```
 
-### x. Kloonataan Repository
+### 3. Kloonataan Repository
 
 `git clone git@github.com:talikkatiia/h6miniprojekti.git`
 
-### x. Testaus ja lopputulos
+### 4. Testaus ja lopputulos
+
+Testaus on demovideossa, mutta tässä vielä komennot
+
+Tarkista. että Salt löytää projektin
+
+`sudo salt-call --local --file-root="$(pwd)" state.show_top`
+
+Suorita Salt
+
+`sudo salt-call --local --file-root="$(pwd)" state.apply`
+
+Tarkista nftables-palvelun tila
+
+`sudo systemctl status nftables`
+
+Näytä palomuurisäännöt
+
+`sudo nft list ruleset`
 
 Saltin onnistunut suoritus
 
