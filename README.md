@@ -157,7 +157,7 @@ Firewall-minion:
 
 ### x. Kloonataan Repository
 
-`git clone ___`
+`git clone git@github.com:talikkatiia/h6miniprojekti.git`
 
 ### x. Testaus ja lopputulos (tähän voi laittaa kuvia tai tekstiä tai molempia)
 
