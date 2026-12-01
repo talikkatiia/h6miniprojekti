@@ -69,30 +69,24 @@ Tätä pitää muokata tai poistaa tai jotain näytti vaa nii kivalle ni lisäsi
 
 ## Ohjeistus (Linux Debian)
 
-### 1. Asennetaan Git
-
-Jos sinulla ei ole Gittiä järjestelmässäsi asennetaan se ensin.
+### 1. Asennetaan tarvittavat perusohjelmat
 
 ```
 sudo apt update
-sudo apt install git
+sudo apt install git nftables curl gnupg -y
 ```
 
 
 
 ### x. Lisätään salt liittyvät asiat (Tarvitaanko jokaista kohtaa)
 
-Luodaan avaimille tallennushakemisto
+Lisää saltin pakettivaraston allekirjoitusavain
 
 ```
 sudo mkdir -p /etc/apt/keyrings
-```
-Ladataan saltin allekirjoitusavain
-
-```
 curl -fsSL
-h,ps://packages.broadcom.com/ar9factory/api/security/keypair/SaltProjectKey/public |
-sudo gpg --dearmor -o /etc/apt/keyrings/salt-archive-keyring.pgp
+https://packages.broadcom.com/artifactory/api/security/keypair/SaltProjectKey/public
+| sudo gpg --dearmor -o /etc/apt/keyrings/salt-archive-keyring.pgp
 ```
 Lisätään saltin pakettivarasto
 
@@ -101,7 +95,7 @@ curl -fsSL h,ps://github.com/saltstack/salt-install-
 guide/releases/latest/download/salt.sources | sudo tee /etc/apt/sources.list.d/salt.sources
 ```
 
-Päivitä pakettiluettelo
+Päivitä pakettivarasto
 
 `sudo apt update`
 
