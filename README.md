@@ -13,7 +13,7 @@ Tiia Talikka & Henri Lamppu
 
 ## Demovideo
 
-Link:
+Link: [Demo](https://video.haaga-helia.fi/media/miniprojekti/0_5z0cvixy)
 
 ## Rakenne
 
