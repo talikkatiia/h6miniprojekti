@@ -17,7 +17,8 @@ Link:
 
 ## Rakenne
 
-Tähän Tree kuva
+<img width="226" height="161" alt="image" src="https://github.com/user-attachments/assets/2416aa14-ab43-48c8-a95e-b01dd087d20b" />
+
 
 ## Johdanto
 
