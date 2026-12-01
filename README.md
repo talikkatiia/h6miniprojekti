@@ -68,7 +68,81 @@ sudo apt install git
 
 `git clone ___`
 
-### x. Lisätään salt pakettivarasto 
+### x. Lisätään salt liittyvät asiat (Tarvitaanko jokaista kohtaa)
+
+Luodaan avaimille tallennushakemisto
+
+```
+sudo mkdir -p /etc/apt/keyrings
+```
+Ladataan saltin allekirjoitusavain
+
+```
+curl -fsSL
+h,ps://packages.broadcom.com/ar9factory/api/security/keypair/SaltProjectKey/public |
+sudo gpg --dearmor -o /etc/apt/keyrings/salt-archive-keyring.pgp
+```
+Lisätään saltin pakettivarasto
+
+```
+curl -fsSL h,ps://github.com/saltstack/salt-install-
+guide/releases/latest/download/salt.sources | sudo tee /etc/apt/sources.list.d/salt.sources
+```
+
+Päivitä pakettiluettelo
+
+`sudo apt update`
+
+Asenna master ja minion
+
+`sudo apt install salt-master salt-minion -y`
+
+Tarkistetaan molempien palveluiden olevan käynnissä
+
+```
+sudo systemctl enable –now salt-master
+sudo systemctl enable –now salt-minion
+
+```
+```
+sudo systemctl status salt-master
+sudo systemctl status salt-minion
+```
+Molemmissa pitäisi lukea active (running) tai active (exited)
+
+Yhdistetään salt master ja minion asetustiedostoon
+
+`sudo nano /etc/salt/minion`
+
+Tiedoston loppuun uudet rivit
+
+```
+Master: 127.0.0.1
+Id: firewall-minion
+```
+Käynnistetään minion uudelleen
+
+`sudo systemctl restart salt-minion`
+
+Tarkistetaan vielä masterilla onko minion lähettänyt avaimensa
+
+`sudo salt-key -L`
+
+Hyväksy avain
+
+`sudo salt-kay -A`
+
+Testaa yhteys
+
+`sudo salt ’*’ test.ping`
+
+Toivottu tulos
+
+```
+Firewall-minion:
+       True
+```
+
 
 
 
