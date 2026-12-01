@@ -65,8 +65,6 @@ Kun suoritetaan salt-komento, master käsittelee määritykset ja paikallinen mi
 | Kohdepalvelin | Debian 13 |
 | Verkko | Virtuaalikone |
 
-Tätä pitää muokata tai poistaa tai jotain näytti vaa nii kivalle ni lisäsin
-
 ## Ohjeistus (Linux Debian)
 
 ### 1. Asennetaan tarvittavat perusohjelmat
