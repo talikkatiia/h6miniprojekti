@@ -64,6 +64,8 @@ Kun suoritetaan salt-komento, master käsittelee määritykset ja paikallinen mi
 | Verkko |  |
 | Käyttöoikeudet | SSH avain todennus |
 
+Tätä pitää muokata tai poistaa tai jotain näytti vaa nii kivalle ni lisäsin
+
 ## Ohjeistus (Linux Debian)
 
 ### 1. Asennetaan Git
