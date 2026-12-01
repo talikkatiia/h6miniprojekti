@@ -57,14 +57,13 @@ Nftables: varsinainen palomuuriohjelma, jonka asetuksia hallitaan
 
 Kun suoritetaan salt-komento, master käsittelee määritykset ja paikallinen minion toteuttaa ne.
 
-## Tarvitset
+## Suoritettu
 
 | Tarvitaan | Lisätietoja |
 |---|---|
-| Hallintajärjestelmä | Ansible installed (e.g. Debian) |
-| Kohdepalvelin | Debian |
-| Verkko |  |
-| Käyttöoikeudet | SSH avain todennus |
+| Hallintajärjestelmä | Ansible |
+| Kohdepalvelin | Debian 13 |
+| Verkko | Virtuaalikone |
 
 Tätä pitää muokata tai poistaa tai jotain näytti vaa nii kivalle ni lisäsin
 
