@@ -89,7 +89,7 @@ https://packages.broadcom.com/artifactory/api/security/keypair/SaltProjectKey/pu
 Lisätään saltin pakettivarasto
 
 ```
-curl -fsSL h,ps://github.com/saltstack/salt-install-
+curl -fsSL https://github.com/saltstack/salt-install-
 guide/releases/latest/download/salt.sources | sudo tee /etc/apt/sources.list.d/salt.sources
 ```
 
