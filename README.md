@@ -151,7 +151,7 @@ Firewall-minion:
 
 `git clone git@github.com:talikkatiia/h6miniprojekti.git`
 
-## Testaus ja lopputulos
+## Testaus/lopputulos
 
 Testaus on demovideossa, mutta tässä vielä komennot
 
